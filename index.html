@@ -5,9 +5,85 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
     <title>Battle Arena</title>
-
 </head>
 <body>
+    <main>
+        <section class="main-menu" id="main-menu">
+            <div class="title-container">
+                <img src="" alt="Battle Arena" class="title-logo">
+                <h1 class="title-heading">BATTLE ARENA</h1>
+                <p class="subtitle">Two warriors. One survivor.</p>
+            </div>
+            <div class="game-mode-container">
+                <h2 class="game-mode-heading">SELECT GAME MODE</h2>
+                <div class="button-container">
+                    <button class="button" id="single-player-button">Single Player</button>
+                    <button class="button" id="two-players-button">Two Players</button>
+                </div>
+            </div>
+            <div class="version-info">
+                <p class="version">BATTLE ARENA V1.0</p>
+            </div>
+        </section>
+        <section class="battle-arena" id="battle-arena">
+            <header class="arena-header">
+                <div class="header-button" id="menu-button-container">
+                    <button class="button" id="menu-button">Menu</button>
+                </div>
+                <h2 class="header-title" id="game-mode-title"> SINGLE PLAYER</h2>
+                <div class="header-button" id="restart-button-container">
+                    <button class="button" id="restart-button">Restart</button>
+                </div>
+            </header>
+            <div class="battlefield">
+                <div class="player-1-container player-container">
+                    <h3 class="player-name" id="player-1-name">PLAYER 1</h3>
+                    <div class="health-container">
+                        <div class="healthbar-wrapper">
+                            <div class="healthbar" id="player-1-healthbar">
+
+                            </div>
+                        </div>
+                        <p class="health-points" id="player-1-health-points">100 / 100 HP</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="" alt="player 1" class="player-img" id="player-1-img">
+                    </div>
+                    <div class="keyboard-control" id="player-1-control">
+                        <kbd class="attack-key">Q</kbd>
+                        <p class="control-text">Press to attack</p>
+                    </div>
+                </div>
+                <div class="player-2-container player-container">
+                    <h3 class="player-name" id="player-2-name">PLAYER 2</h3>
+                    <div class="health-container">
+                        <div class="healthbar-wrapper">
+                            <div class="healthbar" id="player-2-healthbar">
+
+                            </div>
+                        </div>
+                        <p class="health-points" id="player-2-health-points">100 / 100 HP</p>
+                    </div>
+                    <div class="img-container">
+                        <img src="" alt="player 2" class="player-img" id="player-2-img">
+                    </div>
+                    <div class="keyboard-control" id="player-2-control">
+                        <kbd class="attack-key">P</kbd>
+                        <p class="control-text">Press to attack</p>
+                    </div>
+                </div>
+            </div>
+            <div class="battle-status">
+                <h2 id="status-heading">FIGHT!</h2>
+                <p id="battle-description">The battle begins!</p>
+            </div>
+            <div class="battle-log">
+                <h3>BATTLE LOG</h3>
+                <div id="battle-log-msg">
+                </div>
+            </div>
+        </section>
+    </main>
 <script src="script.js"></script>
 </body>
 </html>
