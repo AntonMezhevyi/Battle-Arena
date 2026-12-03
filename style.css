@@ -190,6 +190,8 @@ justify-self: end;
 
 .player-name {
     margin-bottom: 10px;
+    font-family: "Cinzel", sans-serif;
+    font-size: 2em;
 }
 
 #player-1-name {
@@ -227,6 +229,7 @@ justify-self: end;
 }
 
 .health-points {
+    font-size: 1.1em;
     font-weight: 700;
     color: #9CA3AF;
 }
@@ -277,17 +280,17 @@ justify-self: end;
     align-items: center;
 }
 
-/*--------------------------BATTLE----STATUS------------*/
+/*--------------------------COUNTDOWN------------------*/
 
-.battle-status {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.countdown {
+    align-self: center;
+    margin-bottom: 200px;
     padding: 10px;
 }
 
-#status-heading {
-    font-size: 2em;
+#countdown-heading {
+    font-family: "Cinzel", sans-serif;
+    font-size: 4em;
     color: #E8C68A;
 }
 
